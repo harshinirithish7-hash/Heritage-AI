@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HERITAGE AI — See the Story Behind Everything</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- =====================================================
+     PRELOADER
+===================================================== -->
+
+<div id="preloader">
+
+    <div class="loader-symbol">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <div class="loader-text">
+        HERITAGE AI
+    </div>
+
+    <div class="loader-sub">
+        PRESERVING STORIES • POWERED BY AI
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<header class="navbar">
+
+    <a href="#home" class="brand">
+
+        <div class="brand-symbol">
+            H
+        </div>
+
+        <div>
+            <strong>HERITAGE</strong>
+            <span>AI</span>
+        </div>
+
+    </a>
+
+
+    <nav class="nav-links">
+
+        <a href="#home">Home</a>
+        <a href="#scanner">AI Scanner</a>
+        <a href="#explorer">Explorer</a>
+        <a href="#timeline">Time Machine</a>
+        <a href="#restore">Restore</a>
+
+    </nav>
+
+
+    <button class="nav-cta" onclick="openScanner()">
+        <i class="fa-solid fa-wand-magic-sparkles"></i>
+        Discover
+    </button>
+
+
+    <button class="menu-btn" onclick="toggleMenu()">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+</header>
+
+
+<!-- =====================================================
+     MOBILE MENU
+===================================================== -->
+
+<div class="mobile-menu" id="mobileMenu">
+
+    <a href="#home" onclick="toggleMenu()">Home</a>
+    <a href="#scanner" onclick="toggleMenu()">AI Scanner</a>
+    <a href="#explorer" onclick="toggleMenu()">Explorer</a>
+    <a href="#timeline" onclick="toggleMenu()">Time Machine</a>
+    <a href="#restore" onclick="toggleMenu()">Restore</a>
+
+</div>
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="hero" id="home">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <div class="eyebrow">
+            <span></span>
+            AI • CULTURE • MEMORY
+        </div>
+
+        <h1>
+            See the story
+            <em>behind everything.</em>
+        </h1>
+
+        <p>
+            Heritage AI uses artificial intelligence to discover,
+            understand, restore and preserve the stories hidden
+            inside our cultural heritage.
+        </p>
+
+        <div class="hero-buttons">
+
+            <button class="gold-btn" onclick="openScanner()">
+                <i class="fa-solid fa-camera"></i>
+                Scan Heritage
+            </button>
+
+            <a href="#explorer" class="outline-btn">
+                Explore Heritage
+                <i class="fa-solid fa-arrow-down"></i>
+            </a>
+
+        </div>
+
+        <div class="hero-stats">
+
+            <div>
+                <strong>2,400+</strong>
+                <span>Stories preserved</span>
+            </div>
+
+            <div>
+                <strong>180+</strong>
+                <span>Heritage locations</span>
+            </div>
+
+            <div>
+                <strong>24</strong>
+                <span>Regions explored</span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="hero-scroll">
+        <span>SCROLL TO DISCOVER</span>
+        <i class="fa-solid fa-arrow-down"></i>
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     INTRO
+===================================================== -->
+
+<section class="intro section">
+
+    <div class="section-tag">
+        01 — THE IDEA
+    </div>
+
+    <div class="intro-grid">
+
+        <h2>
+            Every artifact
+            <span>has a story.</span>
+        </h2>
+
+        <div class="intro-text">
+
+            <p>
+                An old photograph. A forgotten monument.
+                A traditional instrument. A family memory.
+            </p>
+
+            <p>
+                Heritage AI transforms these fragments of the past
+                into meaningful digital stories using AI-powered
+                recognition, storytelling and restoration.
+            </p>
+
+            <button class="text-btn" onclick="openScanner()">
+                Experience the AI
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     FEATURE CARDS
+===================================================== -->
+
+<section class="features section">
+
+    <div class="section-heading">
+
+        <div>
+            <div class="section-tag">02 — WHAT WE DO</div>
+
+            <h2>
+                From memory
+                <span>to meaning.</span>
+            </h2>
+        </div>
+
+        <p>
+            One platform to explore the past, understand the present
+            and imagine the future of our heritage.
+        </p>
+
+    </div>
+
+
+    <div class="feature-grid">
+
+
+        <article class="feature-card large-card">
+
+            <div class="feature-number">01</div>
+
+            <div class="feature-icon">
+                <i class="fa-solid fa-eye"></i>
+            </div>
+
+            <h3>AI Heritage Scanner</h3>
+
+            <p>
+                Upload an image and let AI identify its possible
+                historical identity, region, era and cultural significance.
+            </p>
+
+            <button onclick="openScanner()">
+                Try Scanner
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+        </article>
+
+
+        <article class="feature-card">
+
+            <div class="feature-number">02</div>
+
+            <div class="feature-icon">
+                <i class="fa-solid fa-book-open"></i>
+            </div>
+
+            <h3>Story Mode</h3>
+
+            <p>
+                Transform historical facts into immersive,
+                human-centered stories.
+            </p>
+
+        </article>
+
+
+        <article class="feature-card">
+
+            <div class="feature-number">03</div>
+
+            <div class="feature-icon">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+            </div>
+
+            <h3>Time Machine</h3>
+
+            <p>
+                Travel between the past, present and imagined future
+                of heritage sites.
+            </p>
+
+        </article>
+
+
+        <article class="feature-card">
+
+            <div class="feature-number">04</div>
+
+            <div class="feature-icon">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+
+            <h3>AI Restoration</h3>
+
+            <p>
+                Experience how AI can restore and digitally preserve
+                old photographs.
+            </p>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     AI SCANNER
+===================================================== -->
+
+<section class="scanner-section section" id="scanner">
+
+    <div class="section-heading centered">
+
+        <div class="section-tag">03 — AI HERITAGE SCANNER</div>
+
+        <h2>
+            Give the past
+            <span>a voice.</span>
+        </h2>
+
+        <p>
+            Upload an image of an artifact, monument or historical
+            object. Our AI will create a heritage profile.
+        </p>
+
+    </div>
+
+
+    <div class="scanner-container">
+
+
+        <div class="upload-panel" id="uploadPanel">
+
+            <input
+                type="file"
+                id="heritageImage"
+                accept="image/*"
+                hidden
+                onchange="previewImage(event)"
+            >
+
+            <div class="upload-content" id="uploadContent">
+
+                <div class="upload-icon">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                </div>
+
+                <h3>
+                    Drop your heritage image
+                </h3>
+
+                <p>
+                    JPG, PNG or WEBP
+                </p>
+
+                <button
+                    class="gold-btn small"
+                    onclick="document.getElementById('heritageImage').click()"
+                >
+                    Choose Image
+                </button>
+
+                <div class="demo-note">
+                    <i class="fa-solid fa-sparkles"></i>
+                    Try with any historical image
+                </div>
+
+            </div>
+
+
+            <img
+                id="imagePreview"
+                class="image-preview"
+                alt="Uploaded heritage"
+            >
+
+        </div>
+
+
+        <div class="scanner-result" id="scannerResult">
+
+            <div class="result-top">
+
+                <div>
+
+                    <div class="result-label">
+                        <span class="live-dot"></span>
+                        AI ANALYSIS
+                    </div>
+
+                    <h3 id="objectName">
+                        Waiting for image...
+                    </h3>
+
+                </div>
+
+                <div class="confidence">
+                    <span>AI CONFIDENCE</span>
+                    <strong id="confidenceValue">—</strong>
+                </div>
+
+            </div>
+
+
+            <div class="result-grid">
+
+                <div class="result-item">
+
+                    <span>
+                        <i class="fa-solid fa-calendar"></i>
+                        Estimated Era
+                    </span>
+
+                    <strong id="eraValue">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div class="result-item">
+
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Region
+                    </span>
+
+                    <strong id="regionValue">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div class="result-item">
+
+                    <span>
+                        <i class="fa-solid fa-landmark"></i>
+                        Category
+                    </span>
+
+                    <strong id="categoryValue">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div class="result-item">
+
+                    <span>
+                        <i class="fa-solid fa-shield-heart"></i>
+                        Heritage Value
+                    </span>
+
+                    <strong id="valueValue">
+                        —
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="story-preview">
+
+                <div class="story-label">
+                    <i class="fa-solid fa-feather"></i>
+                    AI INTERPRETATION
+                </div>
+
+                <p id="aiDescription">
+                    Upload an image to begin the heritage analysis.
+                </p>
+
+            </div>
+
+
+            <div class="result-actions">
+
+                <button
+                    class="gold-btn"
+                    onclick="generateStory()"
+                >
+                    <i class="fa-solid fa-book-open"></i>
+                    Bring Story Alive
+                </button>
+
+                <button
+                    class="outline-btn"
+                    onclick="scrollToSection('restore')"
+                >
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    Restore Image
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     EXPLORER
+===================================================== -->
+
+<section class="explorer section" id="explorer">
+
+    <div class="section-heading">
+
+        <div>
+
+            <div class="section-tag">
+                04 — HERITAGE EXPLORER
+            </div>
+
+            <h2>
+                Explore
+                <span>India's memory.</span>
+            </h2>
+
+        </div>
+
+        <p>
+            Discover places where architecture, culture and stories
+            have survived generations.
+        </p>
+
+    </div>
+
+
+    <div class="explorer-layout">
+
+
+        <div class="map-card">
+
+            <div class="map-grid"></div>
+
+            <div class="map-title">
+                <span>HERITAGE MAP</span>
+                <small>INDIA</small>
+            </div>
+
+
+            <button
+                class="map-pin pin-delhi"
+                onclick="showPlace('Taj Mahal','Agra, Uttar Pradesh','17th Century')"
+            >
+                <span></span>
+            </button>
+
+
+            <button
+                class="map-pin pin-rajasthan"
+                onclick="showPlace('Hawa Mahal','Jaipur, Rajasthan','18th Century')"
+            >
+                <span></span>
+            </button>
+
+
+            <button
+                class="map-pin pin-tamil"
+                onclick="showPlace('Meenakshi Amman Temple','Madurai, Tamil Nadu','Ancient Heritage')"
+            >
+                <span></span>
+            </button>
+
+
+            <button
+                class="map-pin pin-kerala"
+                onclick="showPlace('Traditional Kerala Heritage','Kerala','Historic')"
+            >
+                <span></span>
+            </button>
+
+
+            <div class="map-hint">
+                <i class="fa-solid fa-hand-pointer"></i>
+                Tap a location
+            </div>
+
+        </div>
+
+
+        <div class="place-panel" id="placePanel">
+
+            <div class="place-image">
+                <div class="place-image-overlay"></div>
+
+                <span>
+                    FEATURED HERITAGE
+                </span>
+
+            </div>
+
+            <div class="place-content">
+
+                <div class="place-tag">
+                    AI CURATED
+                </div>
+
+                <h3 id="placeName">
+                    Meenakshi Amman Temple
+                </h3>
+
+                <p class="place-location" id="placeLocation">
+                    Madurai, Tamil Nadu
+                </p>
+
+                <p>
+                    A living cultural landmark where architecture,
+                    devotion, craftsmanship and community continue
+                    to exist together.
+                </p>
+
+                <div class="place-meta">
+
+                    <div>
+                        <span>ERA</span>
+                        <strong id="placeEra">
+                            Ancient Heritage
+                        </strong>
+                    </div>
+
+                    <div>
+                        <span>STATUS</span>
+                        <strong class="preserved">
+                            PRESERVED
+                        </strong>
+                    </div>
+
+                </div>
+
+                <button
+                    class="text-btn"
+                    onclick="generatePlaceStory()"
+                >
+                    Read AI Story
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     TIME MACHINE
+===================================================== -->
+
+<section class="timeline-section section" id="timeline">
+
+    <div class="section-heading centered">
+
+        <div class="section-tag">
+            05 — TIME MACHINE
+        </div>
+
+        <h2>
+            Three moments.
+            <span>One story.</span>
+        </h2>
+
+        <p>
+            Heritage is not frozen in time. Move through its past,
+            present and possible future.
+        </p>
+
+    </div>
+
+
+    <div class="time-machine">
+
+
+        <div class="time-image" id="timeImage">
+
+            <div class="time-overlay"></div>
+
+            <div class="time-info">
+
+                <span id="timeYear">
+                    1600s
+                </span>
+
+                <h3 id="timeTitle">
+                    The Beginning
+                </h3>
+
+                <p id="timeText">
+                    Imagine the first generation of craftsmen
+                    shaping this cultural landmark.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="timeline-controls">
+
+            <button
+                class="time-btn active"
+                onclick="changeTime('past',this)"
+            >
+                <span>01</span>
+                Past
+            </button>
+
+
+            <button
+                class="time-btn"
+                onclick="changeTime('present',this)"
+            >
+                <span>02</span>
+                Present
+            </button>
+
+
+            <button
+                class="time-btn"
+                onclick="changeTime('future',this)"
+            >
+                <span>03</span>
+                Future
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     RESTORATION
+===================================================== -->
+
+<section class="restore-section section" id="restore">
+
+    <div class="restore-grid">
+
+
+        <div class="restore-copy">
+
+            <div class="section-tag">
+                06 — AI RESTORATION
+            </div>
+
+            <h2>
+                What if we could
+                <span>see the past again?</span>
+            </h2>
+
+            <p>
+                Old photographs carry memories, but time leaves
+                scratches, fading and damage behind.
+            </p>
+
+            <p>
+                Heritage AI demonstrates how intelligent restoration
+                can help preserve these visual memories for future
+                generations.
+            </p>
+
+            <div class="restore-features">
+
+                <div>
+                    <i class="fa-solid fa-sparkles"></i>
+                    <span>Detail enhancement</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-palette"></i>
+                    <span>AI colorization</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-image"></i>
+                    <span>Damage reconstruction</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="restore-demo">
+
+            <div class="restore-header">
+
+                <span>
+                    AI RESTORATION STUDIO
+                </span>
+
+                <span class="status-online">
+                    ● ONLINE
+                </span>
+
+            </div>
+
+
+            <div class="before-after">
+
+                <div class="before">
+
+                    <div class="fake-photo old-photo">
+
+                        <div class="photo-content">
+                            <i class="fa-solid fa-landmark"></i>
+                            <span>ARCHIVE</span>
+                            <strong>OLD MEMORY</strong>
+                        </div>
+
+                    </div>
+
+                    <span class="photo-label">
+                        ORIGINAL
+                    </span>
+
+                </div>
+
+
+                <div class="restore-divider">
+                    <div>
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                </div>
+
+
+                <div class="after">
+
+                    <div class="fake-photo restored-photo">
+
+                        <div class="photo-content">
+        
